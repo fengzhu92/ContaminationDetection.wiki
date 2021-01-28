@@ -4,4 +4,4 @@ Welcome to the ContaminationDetection wiki!
 <img src="https://github.com/fengzhu92/ContaminationDetection/blob/main/DetectionGUI.png" alt="Startup" width="500"/>
 
 ## Select Sudoku image file<br/>
-<img src="https://github.com/fengzhu92/CNNSudokuSolver/blob/master/Select%20File.png" alt="FileBrowser" width="500"/>
+<img src="https://github.com/fengzhu92/ContaminationDetection/blob/main/cellDetection.jpg" alt="FileBrowser" width="500"/>
